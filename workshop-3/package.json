@@ -1,0 +1,13 @@
+{
+  "name": "workshop-3-portfolio",
+  "version": "1.0.0",
+  "description": "Site portfolio statique en HTML5 / CSS3",
+  "private": true,
+  "scripts": {
+    "start": "serve -l 3000 .",
+    "hello": "echo \"Hello World : http://localhost:3000/examples/hello-world.html\" && serve -l 3000 ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.8"
+  }
+}
