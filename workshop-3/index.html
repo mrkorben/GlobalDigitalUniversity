@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Prénom Nom — Portfolio</title>
-  <meta name="description" content="Portfolio de Prénom Nom : présentation, articles, réalisations et contact.">
+  <meta name="description" content="Portfolio de Prénom Nom : présentation, services et compétences, articles, réalisations et contact.">
   <meta name="author" content="Prénom Nom">
 
   <!-- Open Graph -->
@@ -37,6 +37,7 @@
       <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
         <ul class="nav-list">
           <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#services">Services</a></li>
           <li><a href="#articles">Articles</a></li>
           <li><a href="#portfolio">Portfolio</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -56,6 +57,39 @@
         </div>
         <img class="hero-img" src="assets/images/placeholder.svg" width="400" height="400"
              alt="Portrait de Prénom Nom">
+      </div>
+    </section>
+
+    <!-- Services / Compétences -->
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="container">
+        <h2 id="services-title" class="section-title">Services &amp; compétences</h2>
+        <ul class="service-grid">
+          <li class="service-card">
+            <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h3 class="service-title">Développement web</h3>
+            <p>Intégration de sites en HTML5, CSS3 et JavaScript, à partir de maquettes, avec un code propre et valide.</p>
+          </li>
+          <li class="service-card">
+            <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="2" y="4" width="14" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="2"/>
+              <rect x="17" y="9" width="5" height="11" rx="1" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M6 18h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <h3 class="service-title">Responsive design</h3>
+            <p>Des interfaces pensées mobile d’abord, qui s’adaptent aux téléphones, tablettes et ordinateurs.</p>
+          </li>
+          <li class="service-card">
+            <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="4.5" r="2" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M4 8.5h16M12 8.5V14m0 0-3.5 6.5M12 14l3.5 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h3 class="service-title">Accessibilité &amp; performance</h3>
+            <p>Respect des bonnes pratiques WCAG, images optimisées et chargement rapide pour tous les visiteurs.</p>
+          </li>
+        </ul>
       </div>
     </section>
 
